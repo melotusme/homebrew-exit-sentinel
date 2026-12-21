@@ -1,6 +1,6 @@
 cask "exit-sentinel" do
-  version "0.11.1"
-  sha256 "8975befa86b982ef2de050ead289566530b1392a611b5bc5214e56040df7ffc6"
+  version "0.11.2"
+  sha256 "7c2f96178c13ef379a882e8aa0edbbc29ca1fe98208a9863d57b648da701c930"
 
   url "https://github.com/melotusme/exit-sentinel-releases/releases/download/v#{version}/Exit.Sentinel.app.tar.gz"
   name "Exit Sentinel"
